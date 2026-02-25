@@ -1,0 +1,293 @@
+/* 
+   Improved Original Design 
+   Retains the ADFS/Microsoft aesthetic but cleans up spacing, fonts, and responsiveness.
+*/
+
+:root {
+  /* Original Palette */
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --link-color: #2672ec;
+  --primary-button: rgb(38, 114, 236);
+  --primary-button-hover: rgb(0, 90, 200);
+  /* Slightly darker for better feedback */
+
+  /* Layout Headers - Specific to this clone */
+  --header-dark-blue: #0a2240;
+  --header-light-blue: #013e75;
+  --border-blue: #256abf;
+
+  /* Spacing Scale */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Modern box sizing */
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Segoe UI", "Segoe", Tahoma, Helvetica, Arial, sans-serif;
+  font-weight: normal;
+  font-size: 15px;
+  /* Slightly bumped from 0.9em for readability */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Layout Defaults */
+.full-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color);
+  /* The banner background */
+  background-image: linear-gradient(to bottom, var(--header-light-blue) 300px, var(--bg-color) 300px);
+  background-repeat: no-repeat;
+}
+
+/* Branding Banner */
+.branding-wrapper,
+header.branding-wrapper {
+  background-color: var(--header-light-blue);
+  border-top: 23px solid var(--header-dark-blue);
+  height: 80px;
+  /* Specific height for the banner area */
+  width: 100%;
+  position: relative;
+  background-image: url("https://my.infrastructure.gov.au/Images/crest.png?v=2");
+  background-repeat: no-repeat;
+  background-position: 20% center;
+  /* Better positioning */
+  background-size: auto 65px;
+}
+
+@media (max-width: 800px) {
+
+  .branding-wrapper,
+  header.branding-wrapper {
+    background-position: center center;
+  }
+}
+
+/* Main Content Card */
+.content-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  /* Slightly wider than original 760px */
+  margin: 0 auto;
+  padding-top: 40px;
+}
+
+.content,
+main.content {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  /* Focus the content */
+  padding: var(--spacing-xl);
+  /* Optional: subtle shadow to lift it off the blue background if overlapping, 
+     but original design is flat. We'll keep it mostly flat but clean. */
+}
+
+/* Header / Logo in Content */
+.header,
+header.header {
+  margin-bottom: var(--spacing-lg);
+}
+
+.logo-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* content image */
+}
+
+/* Typography map */
+h1,
+.giant-text {
+  font-size: 24px;
+  font-weight: 300;
+  margin-bottom: var(--spacing-md);
+  color: #1b1b1b;
+}
+
+h2,
+.big-text {
+  font-size: 20px;
+  font-weight: 300;
+  margin-bottom: var(--spacing-md);
+}
+
+h3,
+.normal-text {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+  color: #333;
+}
+
+/* Forms */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+label {
+  display: block;
+  margin-bottom: var(--spacing-xs);
+  color: #333;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+.text {
+  width: 100%;
+  height: 36px;
+  /* Taller touch target */
+  padding: 6px 10px;
+  border: 1px solid #7a7a7a;
+  /* accessible contrast */
+  font-size: 15px;
+  font-family: inherit;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+.text:focus {
+  border-color: #333;
+  outline: 2px solid var(--link-color);
+  /* Accessible focus state */
+}
+
+/* Buttons */
+.submission-area {
+  margin-top: var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+button.submit,
+input[type="submit"],
+span.submit {
+  background-color: var(--primary-button);
+  color: white;
+  border: 1px solid var(--primary-button);
+  padding: 6px 24px;
+  min-width: 100px;
+  height: 36px;
+  font-size: 15px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+button.submit:hover,
+input[type="submit"]:hover,
+span.submit:hover {
+  background-color: var(--primary-button-hover);
+}
+
+/* Cancel / specific buttons */
+.cancel-button {
+  background-color: transparent;
+  color: #333;
+  border: 1px solid #7a7a7a;
+}
+
+.cancel-button:hover {
+  background-color: #f0f0f0;
+}
+
+/* Footer */
+.footer,
+footer.footer {
+  margin-top: auto;
+  padding: var(--spacing-lg);
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+  width: 100%;
+}
+
+.footer-links {
+  display: block;
+}
+
+.footer .copyright {
+  margin-right: 10px;
+}
+
+.footer a {
+  margin-left: 10px;
+  color: #444;
+}
+
+/* Utilities */
+.error {
+  color: #e00;
+  margin-bottom: var(--spacing-md);
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .branding-wrapper {
+    display: none;
+    /* Hide top banner on mobile per original design pattern */
+  }
+
+  .content-wrapper {
+    padding-top: 20px;
+    background-color: white;
+    /* entire page white on mobile */
+  }
+
+  .content {
+    box-shadow: none;
+    padding: var(--spacing-md);
+    max-width: 100%;
+  }
+
+  .full-page {
+    background-image: none;
+    background-color: white;
+  }
+}

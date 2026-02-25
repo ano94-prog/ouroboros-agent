@@ -1,0 +1,338 @@
+.admin-panel {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a2240 0%, #013e75 100%);
+    color: #ffffff;
+    padding: var(--spacing-lg);
+    font-family: var(--font-family);
+    position: relative;
+}
+
+/* Victim Alert Banner */
+.victim-alert {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, var(--error-color) 0%, #991b1b 100%);
+    color: white;
+    padding: var(--spacing-md);
+    text-align: center;
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    z-index: 9999;
+    animation: flashAlert 0.5s infinite alternate;
+    box-shadow: 0 4px 20px rgba(220, 38, 38, 0.5);
+    border-bottom: 4px solid #fbbf24;
+}
+
+@keyframes flashAlert {
+    0% {
+        background: linear-gradient(135deg, var(--error-color) 0%, #991b1b 100%);
+        transform: scale(1);
+    }
+
+    100% {
+        background: linear-gradient(135deg, #991b1b 0%, #7f1d1d 100%);
+        transform: scale(1.02);
+    }
+}
+
+.admin-header {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg) var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: var(--font-size-2xl);
+    font-weight: 300;
+    letter-spacing: -0.5px;
+    color: white;
+}
+
+.status-indicators {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.status-badge {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 10px 20px;
+    border-radius: var(--border-radius-md);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: var(--font-size-sm);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #6b7280;
+    display: inline-block;
+    animation: pulse 2s infinite;
+}
+
+.indicator.active {
+    background: var(--success-color);
+    box-shadow: 0 0 10px rgba(46, 125, 50, 0.5);
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.admin-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-xl);
+}
+
+.panel {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.panel h2 {
+    margin: 0 0 var(--spacing-lg) 0;
+    font-size: 1.4em;
+    font-weight: 400;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 10px;
+    color: white;
+}
+
+.sessions-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    max-height: 70vh;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.sessions-grid::-webkit-scrollbar {
+    width: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.sessions-grid::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+}
+
+.data-row {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.data-label {
+    min-width: 90px;
+    font-size: 0.85em;
+    color: #d1d5db;
+    font-weight: 500;
+}
+
+.data-value {
+    flex: 1;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+    padding: 6px 10px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    word-break: break-all;
+    position: relative;
+    color: #e5e7eb;
+}
+
+.data-value.username {
+    color: #60a5fa;
+    font-weight: 600;
+}
+
+.data-value.password .revealed {
+    display: none;
+    color: #f87171;
+    font-weight: 600;
+}
+
+.data-value.password .masked {
+    color: #d1d5db;
+}
+
+.data-value.password:hover .masked {
+    display: none;
+}
+
+.data-value.password:hover .revealed {
+    display: inline;
+}
+
+.data-value em.empty {
+    color: #6b7280;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+.session-footer {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.session-footer small {
+    color: #9ca3af;
+    font-size: 0.75em;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #9ca3af;
+    font-style: italic;
+}
+
+.empty-state p {
+    font-size: 1.1em;
+}
+
+/* Login Attempts Table */
+.attempts-table-container {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.attempts-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9em;
+}
+
+.attempts-table thead {
+    position: sticky;
+    top: 0;
+    background: rgba(10, 34, 64, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+}
+
+.attempts-table th {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    font-weight: 600;
+    color: #93c5fd;
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.attempts-table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.2s ease;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.attempts-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.attempts-table td {
+    padding: 12px;
+    color: #e5e7eb;
+}
+
+.session-id-cell {
+    font-family: 'Courier New', monospace;
+    font-size: 0.85em;
+    color: #93c5fd;
+}
+
+.username-cell {
+    font-weight: 600;
+    color: #60a5fa;
+}
+
+.password-cell {
+    font-family: 'Courier New', monospace;
+}
+
+.password-reveal .revealed {
+    display: none;
+    color: #f87171;
+    font-weight: 600;
+}
+
+.password-reveal .masked {
+    color: #d1d5db;
+}
+
+.attempts-table tbody tr:hover .password-reveal .masked {
+    display: none;
+}
+
+.attempts-table tbody tr:hover .password-reveal .revealed {
+    display: inline;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .admin-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+
+    .status-indicators {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .admin-header h1 {
+        font-size: 1.5em;
+    }
+}

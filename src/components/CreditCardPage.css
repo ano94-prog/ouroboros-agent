@@ -1,0 +1,126 @@
+/* Credit Card Page Specific Styles - Improved Original */
+
+.info-message,
+.verification-notice,
+.help-box {
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+/* Info Box mimicking the original "login message" style but for info */
+.info-message {
+    background-color: #f0f8ff;
+    /* AliceBlue-ish */
+    border: 1px solid #d0e8ff;
+    color: #333;
+}
+
+.verification-notice {
+    background-color: #fff9e6;
+    border: 1px solid #ffe699;
+    color: #5c4a06;
+}
+
+.help-box {
+    background-color: #f5f5f5;
+    border: 1px solid #e1e1e1;
+    color: #444;
+}
+
+.refund-details div {
+    margin-bottom: 6px;
+}
+
+.payment-section-header {
+    margin: 25px 0 15px 0;
+    border-bottom: 1px solid #e1e1e1;
+    padding-bottom: 8px;
+}
+
+.payment-section-header h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #2f2f2f;
+}
+
+.payment-section-header p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+/* Form Layouts */
+.form-row {
+    display: flex;
+    gap: 15px;
+    /* Consistent gap */
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.form-col {
+    flex: 1;
+}
+
+/* Explanation Box - "Why do we need this?" */
+.explanation-box {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-left: 3px solid #0056b3;
+    /* Accent border */
+    font-size: 14px;
+    color: #444;
+}
+
+.explanation-title {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #0056b3;
+}
+
+.explanation-box ul {
+    list-style-position: inside;
+    margin: 0;
+    padding: 0;
+}
+
+.explanation-box li {
+    margin-bottom: 4px;
+}
+
+/* Security Icons/Footer area */
+.security-features {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+}
+
+.security-item {
+    margin-bottom: 4px;
+}
+
+/* Input Tweaks for this page */
+input.text {
+    /* Ensure they look like the main index.css inputs */
+    margin-bottom: 0;
+    /* Let container handle spacing */
+}
+
+/* Responsive specific to CC page forms */
+@media (max-width: 500px) {
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .payment-section-header h3 {
+        font-size: 18px;
+    }
+}
