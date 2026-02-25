@@ -213,9 +213,12 @@ class ConnectionManager:
         self._shutdown_requested = False
         self._consecutive_failures = 0
 
-        # Graceful shutdown
-        signal.signal(signal.SIGTERM, self._handle_signal)
-        signal.signal(signal.SIGINT, self._handle_signal)
+        # Graceful shutdown (requires try/except when in thread)
+        try:
+            signal.signal(signal.SIGTERM, self._handle_signal)
+            signal.signal(signal.SIGINT, self._handle_signal)
+        except ValueError:
+            pass
 
     def _setup_logger(self, log_path: str) -> logging.Logger:
         logger = logging.getLogger(f"cm_{self.name}")
@@ -410,8 +413,8 @@ class ConnectionManager:
 #   137      | Killed by signal          | Restart normally
 #
 # Configure your watchdog to read these exit codes!
- 
- 
+
+
 
 import asyncio
 

@@ -61,7 +61,8 @@ def calculate_bollinger_bands(prices: list, period: int = BB_PERIOD, std: float 
 def calculate_ema(prices: list, period: int) -> float:
     """Calculate EMA."""
     if len(prices) < period:
-        return 0.0
+        # Fallback to SMA if not enough data
+        return round(np.mean(prices), 2) if prices else 0.0
     series = pd.Series(prices)
     return round(series.ewm(span=period, adjust=False).mean().iloc[-1], 2)
 
@@ -76,13 +77,15 @@ def calculate_volume_avg(volumes: list, period: int = 20) -> float:
 # ============================================================
 # MARKET REGIME
 # ============================================================
-def detect_regime(bb_width: float) -> str:
+def detect_regime(bb_width: float, bb_expansion: float = 1.0) -> str:
     """
-    Detect market regime from BB width.
-    Returns: SQUEEZE, RANGE, or TREND
+    Detect market regime from BB width and expansion.
+    Returns: SQUEEZE, BREAKOUT, RANGE, or TREND
     """
-    if bb_width < BB_WIDTH_SQUEEZE:
+    if bb_width < 0.02:
         return "SQUEEZE"
+    elif bb_expansion > 1.3:
+        return "BREAKOUT"
     elif bb_width < BB_WIDTH_RANGE:
         return "RANGE"
     else:
@@ -128,9 +131,14 @@ def generate_signal(
     # EMAs for trend mode
     ema9 = calculate_ema(close_prices_15m, EMA_FAST)
     ema21 = calculate_ema(close_prices_15m, EMA_SLOW)
+    ema50 = calculate_ema(close_prices_15m, 50)
     ema200 = calculate_ema(close_prices_15m, EMA_TREND) if len(close_prices_15m) >= EMA_TREND else 0
 
-    regime = detect_regime(bb["width"])
+    # Calculate expansion to detect breakouts
+    bb_prev = calculate_bollinger_bands(close_prices_15m[:-1])
+    bb_expansion = bb["width"] / bb_prev["width"] if bb_prev["width"] > 0 else 1.0
+
+    regime = detect_regime(bb["width"], bb_expansion)
 
     result["regime"] = regime
     result["indicators"] = {
@@ -147,70 +155,55 @@ def generate_signal(
         "price": current_price,
     }
 
-    # ──── SQUEEZE MODE: Scalping after 6+ hours ────
+    # ──── BREAKOUT MODE: Skip trades to avoid traps ────
+    if regime == "BREAKOUT":
+        result["reason"] = f"BREAKOUT DETECTED: BB expanded by {(bb_expansion-1)*100:.1f}%. Avoiding trades."
+        return result
+
+    # ──── SQUEEZE MODE: Avoid trades ────
     if regime == "SQUEEZE":
-        # Check if we should enable scalping mode
-        if SCALP_ENABLED and squeeze_duration_hours >= SQUEEZE_FALLBACK_HOURS:
-            # MICRO SCALP MODE
-            result["regime"] = "SCALP"
-            result["is_scalp"] = True
-            
-            # Scalp LONG: RSI < 30
-            if rsi_15m <= SCALP_RSI_LONG:
-                result["direction"] = "LONG"
-                result["strength"] = "SCALP"
-                result["position_pct"] = SCALP_POSITION_PCT
-                result["reason"] = f"SCALP LONG: RSI {rsi_15m:.1f} <= {SCALP_RSI_LONG} (Squeeze {squeeze_duration_hours:.1f}h)"
-                return result
-            
-            # Scalp SHORT: RSI > 70
-            elif rsi_15m >= SCALP_RSI_SHORT:
-                result["direction"] = "SHORT"
-                result["strength"] = "SCALP"
-                result["position_pct"] = SCALP_POSITION_PCT
-                result["reason"] = f"SCALP SHORT: RSI {rsi_15m:.1f} >= {SCALP_RSI_SHORT} (Squeeze {squeeze_duration_hours:.1f}h)"
-                return result
-            else:
-                result["reason"] = f"SCALP MODE: RSI {rsi_15m:.1f} (need <{SCALP_RSI_LONG} or >{SCALP_RSI_SHORT}) | Squeeze {squeeze_duration_hours:.1f}h"
-                return result
-        else:
-            result["reason"] = f"SQUEEZE ({squeeze_duration_hours:.1f}h) - Waiting for {SQUEEZE_FALLBACK_HOURS}h to enable scalping"
-            return result
+        result["reason"] = f"SQUEEZE DETECTED: BB Width {bb['width']:.4f} < 0.02. Direction unpredictable. Avoiding trades."
+        return result
 
     # ──── RANGE MODE: Mean reversion ────
     if regime == "RANGE":
         # LONG signals
         if current_price <= bb["lower"]:
-            if rsi_15m <= RSI_LONG_STRONG and vol_ratio >= 2.0:
-                result["direction"] = "LONG"
-                result["strength"] = "STRONG"
-                result["position_pct"] = 1.00  # 100% for small accounts
-                result["reason"] = f"STRONG LONG: RSI {rsi_15m:.1f} <= {RSI_LONG_STRONG}, Vol {vol_ratio:.1f}x, Price at lower BB"
-            elif rsi_15m <= RSI_LONG_NORMAL and rsi_1h <= RSI_LONG_1H_MAX and vol_ratio >= 1.0:
-                result["direction"] = "LONG"
-                result["strength"] = "NORMAL"
-                # Use higher position for extreme RSI (< 20) on small accounts
-                if rsi_15m <= 20:
-                    result["position_pct"] = 1.00  # 100% for extreme oversold (need min 1 contract)
-                else:
-                    result["position_pct"] = 1.00  # 100% for small accounts to meet min contract size
-                result["reason"] = f"LONG: RSI {rsi_15m:.1f} <= {RSI_LONG_NORMAL}, 1H RSI {rsi_1h:.1f}, Vol {vol_ratio:.1f}x"
+            if current_price > ema50:  # TREND FILTER
+                if rsi_15m <= RSI_LONG_STRONG and vol_ratio >= 2.0:
+                    result["direction"] = "LONG"
+                    result["strength"] = "STRONG"
+                    result["position_pct"] = 1.00  # 100% for small accounts
+                    result["reason"] = f"STRONG LONG: RSI {rsi_15m:.1f} <= {RSI_LONG_STRONG}, Vol {vol_ratio:.1f}x, Price at lower BB"
+                elif rsi_15m <= RSI_LONG_NORMAL and rsi_1h <= RSI_LONG_1H_MAX and vol_ratio >= 1.0:
+                    result["direction"] = "LONG"
+                    result["strength"] = "NORMAL"
+                    if rsi_15m <= 20:
+                        result["position_pct"] = 1.00  
+                    else:
+                        result["position_pct"] = 1.00  
+                    result["reason"] = f"LONG: RSI {rsi_15m:.1f} <= {RSI_LONG_NORMAL}, 1H RSI {rsi_1h:.1f}, Vol {vol_ratio:.1f}x"
+            else:
+                result["reason"] = f"Price at lower BB but BELOW 50 EMA ({ema50}). Trend is down. Skipping LONG."
 
         # SHORT signals
         elif current_price >= bb["upper"]:
-            if rsi_15m >= RSI_SHORT_STRONG and vol_ratio >= 2.0:
-                result["direction"] = "SHORT"
-                result["strength"] = "STRONG"
-                result["position_pct"] = 1.00  # 100% for small accounts
-                result["reason"] = f"STRONG SHORT: RSI {rsi_15m:.1f} >= {RSI_SHORT_STRONG}, Vol {vol_ratio:.1f}x, Price at upper BB"
-            elif rsi_15m >= RSI_SHORT_NORMAL and rsi_1h >= RSI_SHORT_1H_MIN and vol_ratio >= 1.0:
-                result["direction"] = "SHORT"
-                result["strength"] = "NORMAL"
-                result["position_pct"] = 1.00  # 100% for small accounts
-                result["reason"] = f"SHORT: RSI {rsi_15m:.1f} >= {RSI_SHORT_NORMAL}, 1H RSI {rsi_1h:.1f}, Vol {vol_ratio:.1f}x"
+            if current_price < ema50:  # TREND FILTER
+                if rsi_15m >= RSI_SHORT_STRONG and vol_ratio >= 2.0:
+                    result["direction"] = "SHORT"
+                    result["strength"] = "STRONG"
+                    result["position_pct"] = 1.00  # 100% for small accounts
+                    result["reason"] = f"STRONG SHORT: RSI {rsi_15m:.1f} >= {RSI_SHORT_STRONG}, Vol {vol_ratio:.1f}x, Price at upper BB"
+                elif rsi_15m >= RSI_SHORT_NORMAL and rsi_1h >= RSI_SHORT_1H_MIN and vol_ratio >= 1.0:
+                    result["direction"] = "SHORT"
+                    result["strength"] = "NORMAL"
+                    result["position_pct"] = 1.00  # 100% for small accounts
+                    result["reason"] = f"SHORT: RSI {rsi_15m:.1f} >= {RSI_SHORT_NORMAL}, 1H RSI {rsi_1h:.1f}, Vol {vol_ratio:.1f}x"
+            else:
+                result["reason"] = f"Price at upper BB but ABOVE 50 EMA ({ema50}). Trend is up. Skipping SHORT."
 
         if result["direction"] == "NONE":
-            result["reason"] = f"RANGE: No signal (RSI {rsi_15m:.1f}, Price vs BB: {_price_bb_position(current_price, bb)})"
+            result["reason"] = result.get("reason") or f"RANGE: No signal (RSI {rsi_15m:.1f}, Price vs BB: {_price_bb_position(current_price, bb)})"
 
     # ──── TREND MODE: Follow trend ────
     elif regime == "TREND":

@@ -3,7 +3,7 @@ Telegram notification sender for KuCoin Futures Bot
 """
 import requests
 import logging
-from config import TELEGRAM_ENABLED, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+from config import TELEGRAM_ENABLED, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, MULTIPLIER
 
 logger = logging.getLogger("futures_bot")
 
@@ -37,7 +37,7 @@ def notify_trade_open(direction: str, size: int, price: float, signal: dict):
     msg = (
         f"🚀 <b>FUTURES TRADE</b>\n"
         f"Direction: <b>{direction}</b>\n"
-        f"Contracts: {size}\n"
+        f"Contracts: {size} (~${size * price * MULTIPLIER:,.2f})\n"
         f"Price: ${price:,.2f}\n"
         f"Signal: {signal.get('strength', 'N/A')}\n"
         f"Regime: {signal.get('regime', 'N/A')}\n"

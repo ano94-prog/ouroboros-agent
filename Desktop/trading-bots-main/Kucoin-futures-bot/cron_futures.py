@@ -403,13 +403,21 @@ def run_cycle():
     # ──── 10. Execute trade ────
     side = "buy" if signal["direction"] == "LONG" else "sell"
     is_scalp = signal.get("is_scalp", False)
+    
+    # HARD STOP LOSS CALCULATION
+    sl_pct = 0.01  # Default 1% SL
+    if is_scalp:
+        sl_pct = 0.002
+    
+    stop_price = current_price * (1 - sl_pct) if side == "buy" else current_price * (1 + sl_pct)
+    stop_price = round(stop_price, 1)
 
     if is_scalp:
-        logger.info(f"EXECUTING SCALP: {signal['direction']} {contracts} contracts @ ~${current_price:,.2f} | SL: {0.002*100:.1f}% | TP: {0.0015*100:.1f}%")
+        logger.info(f"EXECUTING SCALP: {signal['direction']} {contracts} contracts @ ~${current_price:,.2f} | SL: ${stop_price:,.2f}")
     else:
-        logger.info(f"EXECUTING: {signal['direction']} {contracts} contracts @ ~${current_price:,.2f}")
+        logger.info(f"EXECUTING: {signal['direction']} {contracts} contracts @ ~${current_price:,.2f} | SL: ${stop_price:,.2f}")
 
-    result = place_market_order(side=side, size=contracts)
+    result = place_market_order(side=side, size=contracts, stop_loss=stop_price)
 
     if result.get("success"):
         # Save position tracking

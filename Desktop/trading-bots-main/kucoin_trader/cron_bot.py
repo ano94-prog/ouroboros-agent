@@ -17,7 +17,6 @@ import numpy as np
 import hmac
 import hashlib
 import base64
-import fcntl
 import psutil
 from datetime import datetime, timedelta, timezone
 from dotenv import load_dotenv
@@ -156,6 +155,7 @@ class TradingBot:
             'high_24h': None,
             'low_24h': None,
             'last_trade_time': None,
+            'last_signal_time': None,
             'squeeze_start_time': None,
             'squeeze_breakout_triggered': False,
             'in_squeeze': False,
@@ -499,6 +499,14 @@ class TradingBot:
             if datetime.now(timezone.utc) - last < timedelta(minutes=20):
                 return True
         return False
+        
+    def check_signal_cooldown(self):
+        """Check if we are spamming telegram signals"""
+        if self.state.get('last_signal_time'):
+            last = datetime.fromisoformat(self.state['last_signal_time'])
+            if datetime.now(timezone.utc) - last < timedelta(minutes=15):
+                return True
+        return False
     
     def execute_buy(self, price, signal_strength, size_pct):
         """Execute buy order with signal score"""
@@ -673,11 +681,11 @@ class TradingBot:
             df_5m = self.api.get_klines(self.symbol, '5min', 50)
             df_5m = self.calculate_rsi(df_5m, 14)
             
-            # Calculate indicators
             df_15m = self.calculate_bb(df_15m)
             df_15m = self.calculate_rsi(df_15m, 14)
             df_15m = self.calculate_ema(df_15m, 9)
             df_15m = self.calculate_ema(df_15m, 21)
+            df_15m = self.calculate_ema(df_15m, 50)
             df_15m = self.calculate_ema(df_15m, 200)
             # ATR calculation
             df_15m = self.calculate_atr(df_15m, 14)
@@ -708,10 +716,10 @@ class TradingBot:
                 self.state['low_24h'] = price
             self.save_state()
             
-            # Track squeeze duration (threshold: 0.008 - loosened for more trades)
+            # Track squeeze duration 
             was_in_squeeze = self.state.get('in_squeeze', False)
             last_bb_width = self.state.get('last_bb_width')
-            squeeze_threshold = 0.008  # CHANGED: Was 0.015
+            squeeze_threshold = 0.020  # WIDENED threshold to avoid more false positives
             squeeze_fallback_hours = 6  # RSI-only mode after 6 hours
             
             # Calculate squeeze duration if in squeeze
@@ -1048,10 +1056,11 @@ class TradingBot:
                 return  # Skip normal logic in RSI fallback mode
             
             # ENHANCED ENTRY LOGIC - Range Mode with Trend Confirmation
-            if 0.008 <= bb_width <= 0.08:  # CHANGED: Lower bound 0.015 -> 0.008
+            if squeeze_threshold <= bb_width <= 0.08:
                 # Calculate EMA trend direction
                 ema9 = latest['ema_9']
                 ema21 = latest['ema_21']
+                ema50 = latest['ema_50']
                 ema_trend_bullish = ema9 > ema21
                 ema_trend_bearish = ema9 < ema21
                 
@@ -1060,16 +1069,15 @@ class TradingBot:
                 volume_surge = latest['volume'] > (avg_volume * 1.5)  # 1.5x for normal
                 volume_surge_2x = latest['volume'] > (avg_volume * 2.0)  # 2x for strong
                 
-                # LONG Entry
+                # LONG Entry (Require price > EMA50 for longs to avoid catching falling knives)
                 price_below_lower = price <= latest['lower']
                 price_above_upper = price >= latest['upper']
+                trend_aligned_long = price > ema50
                 
                 # NOTE: Session filter removed - BTC trades 24/7
                 
-                # MASTER SPEC: BB + RSI Entry Logic (NO scoring system)
-                
-                # Strong LONG: RSI 15m < 25 + volume > 2x + price below lower BB → 50% size
-                if price_below_lower and rsi_15m < 25 and volume_surge_2x:
+                # Strong LONG: RSI 15m < 25 + volume > 2x + price below lower BB + price > EMA50
+                if price_below_lower and rsi_15m < 25 and volume_surge_2x and trend_aligned_long:
                     if self.check_cooldown():
                         logger.info("Strong LONG: In cooldown")
                     else:
@@ -1077,8 +1085,8 @@ class TradingBot:
                         self.execute_buy(price, 'strong_long', size_pct)
                         return
                 
-                # Normal LONG: RSI 15m < 35 + RSI 1h < 40 + volume > 1.5x + price below lower BB → 30% size
-                elif price_below_lower and rsi_15m < 35 and rsi_1h < 40 and volume_surge:
+                # Normal LONG: RSI 15m < 35 + RSI 1h < 40 + volume > 1.5x + price below lower BB + price > EMA50
+                elif price_below_lower and rsi_15m < 35 and rsi_1h < 40 and volume_surge and trend_aligned_long:
                     if self.check_cooldown():
                         logger.info("Normal LONG: In cooldown")
                     else:
@@ -1086,39 +1094,17 @@ class TradingBot:
                         self.execute_buy(price, 'normal_long', size_pct)
                         return
                 
-                # SHORT signal: RSI > 70 + price above upper BB → Alert only
-                elif price_above_upper and rsi_15m > 70:
-                    logger.info(f"SHORT signal detected at ${price:,.2f} — Alert only (spot can't short)")
-                    # self.send_telegram(f"🔴 SHORT Signal (Alert Only)\nPrice: ${price:,.2f}\nRSI: {rsi_15m:.1f}")
+                # SHORT signal: RSI > 70 + price above upper BB + price < EMA50
+                elif price_above_upper and rsi_15m > 70 and price < ema50:
+                    if not self.check_signal_cooldown():
+                        logger.info(f"SHORT signal detected at ${price:,.2f} — Alert only (spot can't short)")
+                        self.send_telegram(f"🔴 SHORT Signal (Alert Only)\nPrice: ${price:,.2f}\nRSI: {rsi_15m:.1f}\nStatus: Price below EMA50")
+                        self.state['last_signal_time'] = datetime.now(timezone.utc).isoformat()
+                        self.save_state()
+                    else:
+                        logger.info("SHORT signal detected but alert on cooldown")
                 
                 logger.info("No signal: Conditions not met for entry")
-                
-                # SHORT Entry - Alert only (spot can't short)
-                price_above_upper = price >= latest['upper']
-                rsi_short_condition = rsi_15m > 70
-                rsi_1h_short_condition = rsi_1h > 60
-                trend_aligned_short = ema_trend_bearish
-                
-                if price_above_upper and rsi_short_condition and rsi_1h_short_condition:
-                    if self.state['last_trade_time']:
-                        last = datetime.fromisoformat(self.state['last_trade_time'])
-                        if datetime.now(timezone.utc) - last < timedelta(minutes=15):
-                            return
-                    
-                    if volume_surge and trend_aligned_short:
-                        signal_type = 'strong_short_trend'
-                        size_pct = 0.40
-                    elif volume_surge:
-                        signal_type = 'strong_short_volume'
-                        size_pct = 0.35
-                    elif trend_aligned_short:
-                        signal_type = 'normal_short_trend'
-                        size_pct = 0.30
-                    else:
-                        signal_type = 'normal_short'
-                        size_pct = 0.25
-                    
-                    self.execute_short_sell(price, signal_type, size_pct)
             
             # Trend Mode (EMA Crossover) - Enhanced
             elif bb_width > 0.08:
