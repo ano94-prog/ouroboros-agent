@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+logs/
+*.log
+.venv/
+venv/
+check_approval.py

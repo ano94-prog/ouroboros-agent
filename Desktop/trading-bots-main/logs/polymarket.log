@@ -1,0 +1,1544 @@
+fatal: bad revision 'HEAD'
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1943, in main
+    log.info("\U0001f527 Loading configuration...")
+Message: '\U0001f527 Loading configuration...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1952, in main
+    bot = PolymarketBot(cfg, log)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 414, in __init__
+    log.info("\u2705 CLOB SDK client initialized")
+Message: '\u2705 CLOB SDK client initialized'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1683, in run
+    self.log.info("\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550")
+Message: '\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1684, in run
+    self.log.info("  POLYMARKET CRYPTO TRADING BOT")
+Message: '  POLYMARKET CRYPTO TRADING BOT'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1685, in run
+    self.log.info("  Strategy    : %s", self.cfg.strategy.upper())
+Message: '  Strategy    : %s'
+Arguments: ('ARBITRAGE',)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1686, in run
+    self.log.info("  Stake       : $%.2f USDC per trade", self.cfg.stake_usdc)
+Message: '  Stake       : $%.2f USDC per trade'
+Arguments: (1.0,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1687, in run
+    self.log.info("  Arb Thresh  : $%.4f", self.cfg.arb_threshold)
+Message: '  Arb Thresh  : $%.4f'
+Arguments: (0.995,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1688, in run
+    self.log.info("  Drawdown    : %s%%", self.cfg.max_drawdown_pct)
+Message: '  Drawdown    : %s%%'
+Arguments: (30.0,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1689, in run
+    self.log.info("  Underdog    : %s", self.cfg.underdog_mode)
+Message: '  Underdog    : %s'
+Arguments: (False,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1690, in run
+    self.log.info("  DRY_RUN     : %s", self.cfg.dry_run)
+Message: '  DRY_RUN     : %s'
+Arguments: (False,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1691, in run
+    self.log.info("  Wallet      : %s", self.cfg.wallet_address)
+Message: '  Wallet      : %s'
+Arguments: ('0xCf0CC3fcfad82F94197816bf7A30b91F74CfB7e7',)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1692, in run
+    self.log.info("  Max Markets : %d concurrent", self.cfg.max_concurrent_markets)
+Message: '  Max Markets : %d concurrent'
+Arguments: (10,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1693, in run
+    self.log.info("  Min T-Left  : %ds", self.cfg.min_time_remaining)
+Message: '  Min T-Left  : %ds'
+Arguments: (30,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1695, in run
+    self.log.info("  Slugs       : %s", slugs_label)
+Message: '  Slugs       : %s'
+Arguments: ('ALL',)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1701, in run
+    self.log.info("\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550")
+Message: '\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1704, in run
+    await self.ensure_usdc_approval()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 457, in ensure_usdc_approval
+    self.log.info(
+Message: '\U0001f50d %s allowance check: %s (threshold: %s, sufficient: %s)'
+Arguments: ('Neg-Risk CTF Exchange', 115792089237316195423570985008687907853269984665640564039457584007913129639935, 340282366920938463463374607431768211456, True)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1704, in run
+    await self.ensure_usdc_approval()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 463, in ensure_usdc_approval
+    self.log.info("\u2705 %s already approved — skipping", label)
+Message: '\u2705 %s already approved — skipping'
+Arguments: ('Neg-Risk CTF Exchange',)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1704, in run
+    await self.ensure_usdc_approval()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 457, in ensure_usdc_approval
+    self.log.info(
+Message: '\U0001f50d %s allowance check: %s (threshold: %s, sufficient: %s)'
+Arguments: ('Neg-Risk Adapter', 115792089237316195423570985008687907853269984665640564039457584007913129639935, 340282366920938463463374607431768211456, True)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1704, in run
+    await self.ensure_usdc_approval()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 463, in ensure_usdc_approval
+    self.log.info("\u2705 %s already approved — skipping", label)
+Message: '\u2705 %s already approved — skipping'
+Arguments: ('Neg-Risk Adapter',)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1709, in run
+    self.log.info("\U0001f4b0 USDC Balance: $%.2f", balance)
+Message: '\U0001f4b0 USDC Balance: $%.2f'
+Arguments: (6.0,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1713, in run
+    self.log.warning(
+Message: '\u26a0\ufe0f  STAKE_USDC=$%.2f is very low — minimum recommended is $10. Arb profit will be less than gas fees.'
+Arguments: (1.0,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1751, in run
+    markets = await self.discover_markets()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 253, in wrapper
+    return await func(*args, **kwargs)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 537, in discover_markets
+    self.log.info("\U0001f50d Discovering all crypto Up/Down markets...")
+Message: '\U0001f50d Discovering all crypto Up/Down markets...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1751, in run
+    markets = await self.discover_markets()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 253, in wrapper
+    return await func(*args, **kwargs)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 619, in discover_markets
+    self.log.info(
+Message: '\U0001f3af Found %d markets: %s'
+Arguments: (6, 'btc-updown-5m-1771981500 (T-96s), btc-updown-15m-1771981200 (T-396s), btc-updown-5m-1771981800 (T-396s), btc-updown-5m-1771982100 (T-696s), btc-updown-15m-1771982100 (T-1296s), btc-updown-15m-1771983000 (T-2196s)')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1973, in main
+    await bot.run()
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1770, in run
+    self.log.info(
+Message: '\U0001f680 Launching %d parallel market tasks (%d already traded)'
+Arguments: (6, 0)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1818, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001fa99  Tokens \u2502 UP: %s... \u2502 DOWN: %s...'
+Arguments: ('btc-updown-5m-1771981500', '6221665061770792', '4215427746453811')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1865, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f50e Arb scan \u2502 T-%.0fs \u2502 checking orderbook...'
+Arguments: ('btc-updown-5m-1771981500', 92.566253)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 884, in check_arbitrage
+    self.log.info("\U0001f4d6 UP ask missing, using best bid $%.4f as proxy", ask_up)
+Message: '\U0001f4d6 UP ask missing, using best bid $%.4f as proxy'
+Arguments: (0.99,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 898, in check_arbitrage
+    self.log.info(
+Message: '\U0001f4ca Orderbook \u2502 UP: $%.4f \u2502 DOWN: $%.4f \u2502 Combined: $%.4f \u2502 Spread: %.2f%%'
+Arguments: (0.99, 0.01, 1.0, 0.0)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 904, in check_arbitrage
+    self.log.info(
+Message: '\u274c No arb — combined $%.4f >= threshold $%.4f'
+Arguments: (1.0, 0.995)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1818, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001fa99  Tokens \u2502 UP: %s... \u2502 DOWN: %s...'
+Arguments: ('btc-updown-15m-1771981200', '3230523413923549', '8457204552441323')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1837, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f634 Sleeping %.0fs until T-120s (closes %s UTC)'
+Arguments: ('btc-updown-15m-1771981200', 272.357608, '01:15:00')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1818, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001fa99  Tokens \u2502 UP: %s... \u2502 DOWN: %s...'
+Arguments: ('btc-updown-5m-1771981800', '1048421709981921', '3418854395071467')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1837, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f634 Sleeping %.0fs until T-120s (closes %s UTC)'
+Arguments: ('btc-updown-5m-1771981800', 272.030929, '01:15:00')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1818, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001fa99  Tokens \u2502 UP: %s... \u2502 DOWN: %s...'
+Arguments: ('btc-updown-5m-1771982100', '8139219393154057', '8042762379919411')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1837, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f634 Sleeping %.0fs until T-120s (closes %s UTC)'
+Arguments: ('btc-updown-5m-1771982100', 571.837474, '01:20:00')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1818, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001fa99  Tokens \u2502 UP: %s... \u2502 DOWN: %s...'
+Arguments: ('btc-updown-15m-1771982100', '6030113303909063', '6879530997515780')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1837, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f634 Sleeping %.0fs until T-120s (closes %s UTC)'
+Arguments: ('btc-updown-15m-1771982100', 1171.61378, '01:30:00')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1818, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001fa99  Tokens \u2502 UP: %s... \u2502 DOWN: %s...'
+Arguments: ('btc-updown-15m-1771983000', '6190931645668755', '2466484491532454')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1837, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f634 Sleeping %.0fs until T-120s (closes %s UTC)'
+Arguments: ('btc-updown-15m-1771983000', 2071.29107, '01:45:00')
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1865, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f50e Arb scan \u2502 T-%.0fs \u2502 checking orderbook...'
+Arguments: ('btc-updown-5m-1771981500', 82.351921)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 884, in check_arbitrage
+    self.log.info("\U0001f4d6 UP ask missing, using best bid $%.4f as proxy", ask_up)
+Message: '\U0001f4d6 UP ask missing, using best bid $%.4f as proxy'
+Arguments: (0.99,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 898, in check_arbitrage
+    self.log.info(
+Message: '\U0001f4ca Orderbook \u2502 UP: $%.4f \u2502 DOWN: $%.4f \u2502 Combined: $%.4f \u2502 Spread: %.2f%%'
+Arguments: (0.99, 0.01, 1.0, 0.0)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 904, in check_arbitrage
+    self.log.info(
+Message: '\u274c No arb — combined $%.4f >= threshold $%.4f'
+Arguments: (1.0, 0.995)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1865, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f50e Arb scan \u2502 T-%.0fs \u2502 checking orderbook...'
+Arguments: ('btc-updown-5m-1771981500', 72.172915)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 884, in check_arbitrage
+    self.log.info("\U0001f4d6 UP ask missing, using best bid $%.4f as proxy", ask_up)
+Message: '\U0001f4d6 UP ask missing, using best bid $%.4f as proxy'
+Arguments: (0.99,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 898, in check_arbitrage
+    self.log.info(
+Message: '\U0001f4ca Orderbook \u2502 UP: $%.4f \u2502 DOWN: $%.4f \u2502 Combined: $%.4f \u2502 Spread: %.2f%%'
+Arguments: (0.99, 0.01, 1.0, 0.0)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 904, in check_arbitrage
+    self.log.info(
+Message: '\u274c No arb — combined $%.4f >= threshold $%.4f'
+Arguments: (1.0, 0.995)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1865, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f50e Arb scan \u2502 T-%.0fs \u2502 checking orderbook...'
+Arguments: ('btc-updown-5m-1771981500', 61.96314)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 884, in check_arbitrage
+    self.log.info("\U0001f4d6 UP ask missing, using best bid $%.4f as proxy", ask_up)
+Message: '\U0001f4d6 UP ask missing, using best bid $%.4f as proxy'
+Arguments: (0.99,)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 898, in check_arbitrage
+    self.log.info(
+Message: '\U0001f4ca Orderbook \u2502 UP: $%.4f \u2502 DOWN: $%.4f \u2502 Combined: $%.4f \u2502 Spread: %.2f%%'
+Arguments: (0.99, 0.01, 1.0, 0.0)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1869, in _handle_single_market
+    trade = await self.check_arbitrage(up_token, down_token)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 904, in check_arbitrage
+    self.log.info(
+Message: '\u274c No arb — combined $%.4f >= threshold $%.4f'
+Arguments: (1.0, 0.995)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 9: character maps to <undefined>
+Call stack:
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1982, in <module>
+    asyncio.run(main())
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\polymarket-trading-bot\bot.py", line 1865, in _handle_single_market
+    self.log.info(
+Message: '[%s] \U0001f50e Arb scan \u2502 T-%.0fs \u2502 checking orderbook...'
+Arguments: ('btc-updown-5m-1771981500', 51.750573)
+^C

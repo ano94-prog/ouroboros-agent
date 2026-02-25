@@ -1,0 +1,68 @@
+# Polymarket BTC Trading Bot — Implementation Plan
+
+Build a fully async Python trading bot targeting Polymarket's BTC "Up or Down" 15-minute markets, with pure arbitrage as primary strategy and optional directional trading.
+
+## Proposed Changes
+
+### Project Files
+
+All files created in `c:\Users\ANOUAR\Desktop\yupi\Polymarket Bot\`.
+
+---
+
+#### [NEW] [requirements.txt](file:///c:/Users/ANOUAR/Desktop/yupi/Polymarket%20Bot/requirements.txt)
+
+Dependencies: `py-clob-client`, `httpx`, `web3`, `ccxt`, `python-dotenv`, `eth-account`.
+
+---
+
+#### [NEW] [.env.example](file:///c:/Users/ANOUAR/Desktop/yupi/Polymarket%20Bot/.env.example)
+
+Template with all documented config variables (PRIVATE_KEY, POLY_API_*, POLYGON_RPC, STAKE_USDC, MAX_DRAWDOWN_PERCENT, DRY_RUN, STRATEGY, UNDERDOG_MODE, PROXY).
+
+---
+
+#### [NEW] [bot.py](file:///c:/Users/ANOUAR/Desktop/yupi/Polymarket%20Bot/bot.py)
+
+Single-file async bot (~900 lines). Key components:
+
+| Component | Description |
+|-----------|-------------|
+| **Config** | Load `.env`, validate all required vars, derive chain ID + contract addresses from constants |
+| **USDC Approval** | One-time `approve()` on Polygon USDC contract for CTF Exchange, skipped if allowance sufficient |
+| **Market Discovery** | Poll `gamma-api.polymarket.com/markets?tag=crypto` every 15 min, filter for `btc-updown-15m-*` slugs |
+| **Arbitrage Engine** | Fetch orderbook for both UP/DOWN tokens, check if `best_ask_up + best_ask_down < threshold` (default 0.995), place simultaneous limit orders on both sides |
+| **Directional Engine** | Fetch BTC/USDT candles via CCXT (Binance), compute EMA(9)/EMA(21) crossover + RSI(14), pick side. Honest ~52-55% edge. |
+| **Order Management** | Place via `py-clob-client` SDK → fallback to raw httpx POST to CLOB API. Cancel unfilled legs after 8s timeout. |
+| **Risk Management** | Max 1 trade per 15-min window, daily drawdown limit, balance checks |
+| **Stats Tracker** | Wins/losses/PnL per day, reset at UTC midnight, printed after each trade |
+| **Logging** | Dual handler: console (INFO) + file (`logs/bot_YYYYMMDD.log`) with rotation |
+| **DRY_RUN** | Simulates all decisions and prints actions without placing real orders |
+| **Shutdown** | SIGINT/SIGTERM handler cancels open orders, closes sessions, exits cleanly |
+
+Design decisions:
+- **Single file** for portability — no internal imports to manage
+- **Retry decorator** with 3 attempts + exponential backoff on all API calls
+- All contract addresses as module-level constants (Polygon USDC, CTF Exchange)
+- Async sleep until T-15s before market close to minimize API calls
+
+---
+
+#### [NEW] [setup_guide.md](file:///c:/Users/ANOUAR/Desktop/yupi/Polymarket%20Bot/setup_guide.md)
+
+Step-by-step guide: Python install, pip deps, wallet funding, Polymarket API key generation from private key, dry run test, Linux VPS deployment with systemd.
+
+---
+
+## Verification Plan
+
+### Automated Tests
+- `python -c "import py_clob_client; import httpx; import web3; import ccxt; print('OK')"` — verify all imports resolve after `pip install`
+
+### Manual Verification
+1. **Syntax check**: Run `python -m py_compile bot.py` to confirm no syntax errors
+2. **DRY_RUN test**: Copy `.env.example` → `.env`, set `DRY_RUN=true` and a dummy `PRIVATE_KEY`, run `python bot.py` — confirm it starts, discovers markets, prints simulated decisions, and exits cleanly on Ctrl+C
+3. **User live test**: User funds a Polygon wallet, sets real keys, runs with `DRY_RUN=true` first, then switches to live when confident
+
+> [!IMPORTANT]
+> Live trading verification must be done by the user with real credentials. The bot will be delivered in a fully dry-run-safe state.

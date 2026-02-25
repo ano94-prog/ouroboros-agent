@@ -1,0 +1,8 @@
+2026-02-25 01:08:13,721 [ERROR] Telegram error: {"ok":false,"error_code":401,"description":"Unauthorized"}
+2026-02-25 01:08:14,456 [INFO] Leverage set to 2x for XBTUSDTM
+2026-02-25 01:08:14,456 [INFO] Initialized XBTUSDTM with 2x leverage
+2026-02-25 01:08:14,457 [INFO] === Cycle Start: 2026-02-25 01:08:14 UTC ===
+2026-02-25 01:08:15,147 [INFO] Balance: $50.61 | Equity: $50.61
+2026-02-25 01:08:15,522 [INFO] Daily counters reset
+2026-02-25 01:08:16,544 [INFO] BB Width: 0.0113 | RSI: 65.7 | Mode: RANGE | Signal: NONE
+2026-02-25 01:08:16,544 [INFO] No signal: RANGE: No signal (RSI 65.7, Price vs BB: above middle)

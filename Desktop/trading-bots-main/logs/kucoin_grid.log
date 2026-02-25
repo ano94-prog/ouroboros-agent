@@ -1,0 +1,13 @@
+C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\site-packages\kucoin\base_request\base_request.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\kucoin_grid\grid_bot.py", line 22, in <module>
+    logging.FileHandler('/root/kucoin_grid/grid_bot.log')
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1218, in __init__
+    StreamHandler.__init__(self, self._open())
+                                 ~~~~~~~~~~^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py", line 1247, in _open
+    return open_func(self.baseFilename, self.mode,
+                     encoding=self.encoding, errors=self.errors)
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\root\\kucoin_grid\\grid_bot.log'

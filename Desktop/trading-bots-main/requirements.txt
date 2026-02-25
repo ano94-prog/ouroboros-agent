@@ -1,0 +1,20 @@
+# Global dependencies for all trading bots
+python-dotenv>=1.0.0
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# KuCoin Bots
+kucoin-python>=1.0.0
+websockets>=12.0
+
+# Polymarket Bot
+py-clob-client>=0.0.1
+httpx>=0.27.0
+web3>=6.15.0
+ccxt>=4.2.0
+eth-account>=0.11.0
+arch>=6.0
+
+# XAUUSD SMC Bot (MetaApi)
+metaapi-cloud-sdk>=28.0.0

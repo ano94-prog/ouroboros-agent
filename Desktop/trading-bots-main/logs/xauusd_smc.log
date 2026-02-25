@@ -1,0 +1,20 @@
+2026-02-25 01:08:19,203 [INFO] ============================================================
+2026-02-25 01:08:19,204 [INFO] XAUUSD SMC BOT — Pepperstone via MetaApi
+2026-02-25 01:08:19,204 [INFO] Enhanced: Trailing SL | Breakeven | Trade Tracking | Telegram | Resilience
+2026-02-25 01:08:19,204 [INFO] ============================================================
+Traceback (most recent call last):
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\xauusd_smc_bot\bot.py", line 1049, in <module>
+    asyncio.run(run_bot())
+    ~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ANOUAR\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 720, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\ANOUAR\Desktop\trading-bots-main\xauusd_smc_bot\bot.py", line 887, in run_bot
+    from connection_manager import AsyncConnectionManager
+SyntaxError: source code string cannot contain null bytes

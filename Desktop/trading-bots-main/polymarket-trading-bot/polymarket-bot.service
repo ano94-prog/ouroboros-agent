@@ -1,0 +1,17 @@
+[Unit]
+Description=Polymarket Trading Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/projects/polymarket-trading-bot
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/usr/bin/python3 /root/projects/polymarket-trading-bot/bot.py
+Restart=always
+RestartSec=30
+StandardOutput=append:/root/projects/polymarket-trading-bot/logs/polymarket.log
+StandardError=append:/root/projects/polymarket-trading-bot/logs/polymarket.log
+
+[Install]
+WantedBy=multi-user.target
